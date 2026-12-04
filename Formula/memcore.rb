@@ -1,30 +1,30 @@
 class Memcore < Formula
   desc "Long-term memory for coding agents"
   homepage "https://memco.re"
-  version "0.14.1"
+  version "0.15.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/atmin/memcore/releases/download/v0.14.1/memcore-darwin-arm64", using: :nounzip
-      sha256 "fceebb814864c2d7eaf97f778692b1cf1a8bb19480bdebe08002a28876e9522d"
+      url "https://github.com/atmin/memcore/releases/download/v0.15.0/memcore-darwin-arm64", using: :nounzip
+      sha256 "a6e4e4ea099f3e326d6ed43f19511cdda2454e0870e8abd78aa0f16b65ba59a9"
       depends_on arch: :arm64
     end
     on_intel do
-      url "https://github.com/atmin/memcore/releases/download/v0.14.1/memcore-darwin-amd64", using: :nounzip
-      sha256 "b6abdd7fdbdeb73e3832e1abdca6ca71d26c73ee508f434a4d36d34d53258474"
+      url "https://github.com/atmin/memcore/releases/download/v0.15.0/memcore-darwin-amd64", using: :nounzip
+      sha256 "eb738d4789f94c58d38228fe722f6e5e742683a0b9c130ee66af459fa50ea7f6"
       depends_on arch: :x86_64
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/atmin/memcore/releases/download/v0.14.1/memcore-linux-arm64-glibc", using: :nounzip
-      sha256 "5fb070b32672ff5aa063902aa075ff7db9741f914088eaf56de9866c2c4e9b51"
+      url "https://github.com/atmin/memcore/releases/download/v0.15.0/memcore-linux-arm64", using: :nounzip
+      sha256 "8a1207612d80a10c84b3519633f7d58c35ccc6ab1d7dbf85cee29f98ba890608"
       depends_on arch: :arm64
     end
     on_intel do
-      url "https://github.com/atmin/memcore/releases/download/v0.14.1/memcore-linux-amd64-glibc", using: :nounzip
-      sha256 "e322731bab306fc98c9391d58ea409bdea7e4512adeb603a3bccc0206c95f1e8"
+      url "https://github.com/atmin/memcore/releases/download/v0.15.0/memcore-linux-amd64", using: :nounzip
+      sha256 "e17787b61b675b08e97cce7833295fad75d5166b55661ae02ed173b3bcb7c39e"
       depends_on arch: :x86_64
     end
   end
@@ -36,7 +36,7 @@ class Memcore < Formula
 
   def caveats
     <<~EOS
-      To add the desktop application, run this after the installation and after each upgrade:
+      To add the application of the wiki, run this after the installation and after each upgrade:
         memcore ui --install
     EOS
   end
