@@ -1,30 +1,30 @@
 class Memcore < Formula
   desc "Long-term memory for coding agents"
   homepage "https://memco.re"
-  version "0.23.0"
+  version "0.24.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/atmin/memcore/releases/download/v0.23.0/memcore-darwin-arm64", using: :nounzip
-      sha256 "60515e864c685bec9b5c20e5fb8b2138d898d06993ee6017b80ae65dd04cefc1"
+      url "https://github.com/atmin/memcore/releases/download/v0.24.0/memcore-darwin-arm64", using: :nounzip
+      sha256 "42c5d8c4420c522fc44cd1ef0d8e4de905eebba22fb842e54da376509e06298e"
       depends_on arch: :arm64
     end
     on_intel do
-      url "https://github.com/atmin/memcore/releases/download/v0.23.0/memcore-darwin-amd64", using: :nounzip
-      sha256 "5094970798594cb8e3d509897f48560cb5e006365874ed12814db03ee3b79c28"
+      url "https://github.com/atmin/memcore/releases/download/v0.24.0/memcore-darwin-amd64", using: :nounzip
+      sha256 "440c77ca603ee6241bb76cc1fdff4c601b915aeb4e85cf4a540faa98ee158ec5"
       depends_on arch: :x86_64
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/atmin/memcore/releases/download/v0.23.0/memcore-linux-arm64", using: :nounzip
-      sha256 "0d54dff6368c40d8cc17a29c2d58bc2fd1a5d1be245d09c14318aba3dd6d5e25"
+      url "https://github.com/atmin/memcore/releases/download/v0.24.0/memcore-linux-arm64", using: :nounzip
+      sha256 "c7f60ad08a59fded9d3ca04e745a72995346224eff459d3e069a58d6d23fc14f"
       depends_on arch: :arm64
     end
     on_intel do
-      url "https://github.com/atmin/memcore/releases/download/v0.23.0/memcore-linux-amd64", using: :nounzip
-      sha256 "3a6511fcfc1bbc55c4737649a3134b936752f3692db98ecc7a270e9deb0a184a"
+      url "https://github.com/atmin/memcore/releases/download/v0.24.0/memcore-linux-amd64", using: :nounzip
+      sha256 "6675ce91d8a19bdde5e0dd008eeb852d3da153fda9b2127ad19cd50120b9d185"
       depends_on arch: :x86_64
     end
   end
